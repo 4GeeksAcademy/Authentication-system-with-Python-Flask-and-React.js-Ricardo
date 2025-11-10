@@ -1,5 +1,5 @@
 import React, { useEffect } from "react"
-import { LogIn } from "../components/LogIn.jsx";
+import { SignUpLogIn } from "../components/SignUpLogIn.jsx";
 
 export const Home = () => {
 
@@ -8,7 +8,7 @@ export const Home = () => {
 
 	return (
 		<div className="text-center mt-5">
-			<LogIn />
+			<SignUpLogIn />
 		</div>
 	);
 }; 
